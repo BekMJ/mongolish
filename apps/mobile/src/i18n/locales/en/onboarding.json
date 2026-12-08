@@ -1,0 +1,162 @@
+{
+  "welcome": {
+    "navTitle": "Welcome",
+    "title": "Welcome to Mongolish",
+    "subtitle": "Choose what you want to learn first, then we will build the right path around you.",
+    "context": "Move through {{lessonTerm}}s and {{unitTerm}}s, protect your {{streakTerm}}, and stay focused on your {{goalTerm}}.",
+    "coachEyebrow": "Two learning paths",
+    "coachTitle": "Start by choosing your language direction",
+    "coachBody": "If you speak Mongolian, the app will guide you in Mongolian while you learn English. If you speak English, the app will guide you in English while you learn Mongolian.",
+    "primaryCta": "Choose my language"
+  },
+  "accountAccess": {
+    "navTitle": "Account",
+    "title": "Save your progress?",
+    "subtitle": "Create an account, sign in, or continue as a guest. You can still start learning right away.",
+    "coachEyebrow": "Your choice",
+    "coachTitle": "Your app language is ready",
+    "coachBody": "We will keep this flow in English while you learn Mongolian. An account helps keep progress safer across devices.",
+    "signUpCta": "Create a free account",
+    "signInCta": "I already have an account",
+    "guestCta": "Continue without an account"
+  },
+  "direction": {
+    "navTitle": "Learning direction",
+    "title": "What do you want to learn?",
+    "subtitle": "Choose your starting language and target language. Lessons, progress, and recommendations stay separate for each path.",
+    "coachEyebrow": "Start with the right path",
+    "coachTitle": "The app language follows the language you already speak",
+    "coachBody": "Mongolian speakers will see onboarding in Mongolian for English lessons. English speakers will see onboarding in English for Mongolian lessons.",
+    "continueCta": "Continue",
+    "persistError": "There was an error saving your learning direction. Please try again.",
+    "currentBadge": "Available now",
+    "plannedBadge": "Starter path",
+    "languages": {
+      "mn": "Mongolian",
+      "en": "English"
+    },
+    "options": {
+      "mnToEn": {
+        "title": "I speak Mongolian and want to learn English",
+        "description": "Use Mongolian instructions while learning English."
+      },
+      "enToMn": {
+        "title": "I speak English and want to learn Mongolian",
+        "description": "Use English instructions while learning Mongolian with Cyrillic and romanization support."
+      }
+    }
+  },
+  "purpose": {
+    "navTitle": "Learning goal",
+    "title": "Why are you learning Mongolian?",
+    "subtitle": "Pick one or more goals so the app can prioritize useful lessons.",
+    "hint": "You can skip this now and update it later.",
+    "continueCta": "Save my choices",
+    "skipCta": "Skip",
+    "persistError": "There was an error saving your choices. Please try again.",
+    "options": {
+      "travel": {
+        "label": "Travel",
+        "description": "Understand and use practical phrases for trips, directions, food, and local situations."
+      },
+      "work_tech": {
+        "label": "Work and projects",
+        "description": "Build confidence for professional conversations, messages, and collaboration."
+      },
+      "school_exams": {
+        "label": "Study",
+        "description": "Learn the basics needed for classes, structured study, or future exams."
+      },
+      "daily_conversation": {
+        "label": "Daily conversation",
+        "description": "Handle greetings, introductions, family, routines, and simple back-and-forth conversations."
+      },
+      "entertainment": {
+        "label": "Culture and media",
+        "description": "Understand songs, videos, posts, and everyday Mongolian content with less translation."
+      }
+    }
+  },
+  "assessment": {
+    "navTitle": "Starting level",
+    "title": "Find your Mongolian starting point",
+    "subtitle": "Answer a few quick questions so we do not start too easy or too hard.",
+    "exposureLabel": "How much Mongolian have you seen or used before?",
+    "selfAssessmentLabel": "Which statement sounds most like you?",
+    "decisionLabel": "Next step",
+    "coachEyebrow": "Why this matters",
+    "coachTitle": "A better starting point makes the first lessons feel useful",
+    "coachBody": "Your experience and self-rating help us recommend a starting stage. If the answer is unclear, we add a short placement quiz.",
+    "continueCta": "Continue",
+    "persistError": "There was an error saving your starting level. Please try again.",
+    "quizRequiredHint": "You will get a short placement quiz so we can choose a better starting point.",
+    "quizSkippedHint": "You will start with beginner lessons, so we can skip the quiz for now.",
+    "exposure": {
+      "none": {
+        "label": "Almost none",
+        "description": "I have not studied Mongolian and do not recognize many words yet."
+      },
+      "school": {
+        "label": "A little structured study",
+        "description": "I have taken a class, used a course, or learned some basics before."
+      },
+      "self_study": {
+        "label": "Some self-study",
+        "description": "I have used apps, videos, books, or notes to learn a small amount."
+      },
+      "daily_use": {
+        "label": "Regular exposure",
+        "description": "I hear, read, or use Mongolian sometimes through family, friends, work, or media."
+      }
+    },
+    "selfAssessment": {
+      "complete_beginner": {
+        "label": "I am a complete beginner",
+        "description": "I need help with greetings, sounds, and the writing system."
+      },
+      "basic_phrases": {
+        "label": "I know a few words or phrases",
+        "description": "I can recognize basic greetings or common words, but cannot hold a conversation yet."
+      },
+      "short_conversations": {
+        "label": "I can handle very short exchanges",
+        "description": "I can ask or answer simple questions with support."
+      },
+      "familiar_topics": {
+        "label": "I can talk about familiar topics",
+        "description": "I can discuss myself, family, routines, or basic needs with simple sentences."
+      }
+    }
+  },
+  "placementQuiz": {
+    "navTitle": "Placement quiz",
+    "title": "Short Mongolian placement quiz",
+    "subtitle": "Five quick questions to help choose the best starting point.",
+    "coachEyebrow": "Low pressure",
+    "coachTitle": "This is only used to place you better",
+    "coachBody": "Choose the answer that looks most familiar. The result only affects where your learning path starts.",
+    "questionLabel": "Question {{current}} / {{total}}",
+    "continueCta": "Show recommendation",
+    "persistError": "There was an error saving your quiz result. Please try again.",
+    "missingProfile": "Choose your experience and current level before taking this quiz."
+  },
+  "complete": {
+    "navTitle": "Ready",
+    "title": "Your path is ready",
+    "subtitle": "Start your first {{lessonTerm}} and build steady progress toward your {{goalTerm}}.",
+    "coachEyebrow": "Next step is clear",
+    "coachTitle": "Your home screen will show the right starting lesson",
+    "coachBody": "From the home screen, continue into the recommended stage and follow the path lesson by lesson.",
+    "selectedSummary_one": "Saved {{count}} goal. We will use it to tune your first lessons.",
+    "selectedSummary_other": "Saved {{count}} goals. We will use them to tune your first lessons.",
+    "skippedSummary": "You skipped the goal step. You can update it later from settings.",
+    "fallbackSummary": "Everything is ready to start learning.",
+    "placementLabel": "Recommended starting stage",
+    "placementHoursRange": "This stage usually represents about {{min}}-{{max}} hours of learning.",
+    "placementHoursOpen": "This stage usually represents about {{min}}+ hours of learning.",
+    "placementFromSelfAssessment": "This recommendation is based on your self-assessment.",
+    "placementFromQuiz": "This recommendation is based on your self-assessment and short quiz.",
+    "primaryCta": "Start learning",
+    "guestPersistError": "There was an error switching to guest mode. Please try again."
+  }
+}

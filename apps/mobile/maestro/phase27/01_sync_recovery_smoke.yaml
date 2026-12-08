@@ -1,0 +1,23 @@
+appId: com.anonymous.nomadlingo-mobile
+name: "Phase 27 sync recovery smoke"
+---
+- launchApp:
+    stopApp: false
+- assertVisible:
+    id: "home-page-shell"
+- assertVisible:
+    id: "home-sync-status"
+- assertVisible:
+    id: "home-sync-status-badge"
+- assertVisible:
+    id: "home-sync-status-action"
+- tapOn:
+    id: "home-sync-status-action"
+- assertVisible:
+    id: "home-destination-curriculum"
+- tapOn:
+    id: "home-destination-curriculum"
+- assertVisible:
+    id: "course-path-screen"
+- assertVisible:
+    id: "journey-sync-status"

@@ -1,0 +1,53 @@
+{
+  "navTitle": "Account & Privacy",
+  "privacyNavTitle": "Privacy Policy",
+  "title": "Account & Privacy",
+  "subtitle": "Manage sign-in, privacy information, and account deletion from one place.",
+  "signOutCta": "Sign out",
+  "status": {
+    "eyebrow": "Current access",
+    "signedIn": "Signed in",
+    "guest": "Guest learning",
+    "email": "Signed in as {{email}}.",
+    "guestBody": "Your progress is stored on this device. You can delete guest data at any time."
+  },
+  "privacy": {
+    "eyebrow": "Privacy",
+    "body": "Review what Mongolish stores, why permissions are requested, and how deletion works.",
+    "openCta": "Open privacy policy"
+  },
+  "deletion": {
+    "eyebrow": "Deletion",
+    "authenticatedBody": "Deleting your account requests removal of your account record and associated learning data. This cannot be undone.",
+    "guestBody": "Deleting guest data removes local progress, goals, reminders, personalization, and onboarding choices from this device.",
+    "deleteAccountCta": "Delete account",
+    "deleteGuestCta": "Delete guest data",
+    "confirmTitle": "Delete your account?",
+    "confirmBody": "This requests deletion of your account and associated learning data. You will be returned to onboarding.",
+    "confirmGuestTitle": "Delete guest data?",
+    "confirmGuestBody": "This removes local guest progress and preferences from this device. You will be returned to onboarding.",
+    "cancel": "Cancel",
+    "confirmCta": "Delete account",
+    "confirmGuestCta": "Delete data",
+    "remoteRequested": "Account deletion was requested. Your local data was removed from this device.",
+    "guestDeleted": "Guest data was removed from this device."
+  },
+  "errors": {
+    "signOutFailed": "We could not sign you out. Please try again.",
+    "deletionFailed": "We could not complete the deletion request. Please try again.",
+    "deletionUnconfigured": "Account deletion is not configured for this build. Set EXPO_PUBLIC_ACCOUNT_DELETION_URL before App Store review."
+  },
+  "policy": {
+    "title": "Privacy Policy",
+    "subtitle": "A readable in-app summary for App Store review and user trust.",
+    "dataTitle": "Data we store",
+    "dataBody": "Mongolish stores account email for signed-in users, guest/session identifiers, lesson progress, goals, streaks, reminder preferences, speaking attempt metadata, mistakes, personalization signals, offline packs, and sync status. Guest users can learn without creating an account.",
+    "permissionsTitle": "Permissions",
+    "permissionsBody": "Microphone access is used only for speaking practice. Notification permission is used only for optional learning reminders. If a permission is denied, core learning remains available.",
+    "deletionTitle": "Retention and deletion",
+    "deletionBody": "Users can initiate deletion from Account & Privacy. Guest deletion removes local device data. Signed-in account deletion requests removal of the account record and associated learning data through the configured backend deletion endpoint.",
+    "metadataTitle": "App Store metadata URL",
+    "externalPolicyMissing": "Set EXPO_PUBLIC_PRIVACY_POLICY_URL and use the same URL in App Store Connect before submission.",
+    "openExternalCta": "Open full policy"
+  }
+}

@@ -1,0 +1,28 @@
+appId: com.anonymous.nomadlingo-mobile
+name: "Phase 16 lesson draft restart"
+---
+- launchApp:
+    stopApp: false
+- assertVisible:
+    id: "lesson-progress-track"
+- assertVisible:
+    id: "exercise-multiple-choice"
+
+- tapOn:
+    id: "exercise-choice-choice-hello"
+- tapOn:
+    id: "exercise-submit"
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- assertVisible:
+    id: "exercise-tap-order"
+
+- killApp
+- launchApp:
+    stopApp: false
+- assertVisible: "Эхнээс нь дахин эхлэх"
+- tapOn: "Эхнээс нь дахин эхлэх"
+- assertVisible:
+    id: "exercise-multiple-choice"

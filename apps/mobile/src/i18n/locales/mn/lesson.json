@@ -1,0 +1,765 @@
+{
+  "lessonSession": {
+    "navTitle": "Хичээлийн дасгал"
+  },
+  "progress": {
+    "step": "{{total}}-оос {{current}} алхам",
+    "score": "Оноо: {{score}}",
+    "lessonLabel": "Хичээл",
+    "completedLabel": "Дууссан",
+    "remaining": "Үлдсэн: {{remaining}}/{{total}}",
+    "nextAction": "Дараагийн алхам: {{action}}"
+  },
+  "sequence": {
+    "progress": "{{current}}/{{total}} алхам",
+    "stages": {
+      "learn": {
+        "label": "Сурах",
+        "description": "Дасгал хийхээс өмнө шинэ дүрэм, хэллэг эсвэл бүтцийг анзаараарай."
+      },
+      "recognize": {
+        "label": "Таних",
+        "description": "Шинэ үг, хэлбэртэй эхлээд танилцахын тулд зөв утгыг сонгоно."
+      },
+      "listen": {
+        "label": "Сонсох",
+        "description": "Өөрөө хариулахаас өмнө сонсголын мэдрэмжээ дасгалжуулна."
+      },
+      "speak": {
+        "label": "Хэлэх",
+        "description": "Хэллэгийг тод давтаж, дуудлагын итгэлээ нэмэгдүүлнэ."
+      },
+      "build": {
+        "label": "Бүтээх",
+        "description": "Үгийг зөв дараалалд оруулж, өгүүлбэрийн бүтцэд төвлөрнө."
+      },
+      "type": {
+        "label": "Бичих",
+        "description": "Сонголтод найдалгүй хариултаа өөрөө санаж бичнэ."
+      },
+      "write": {
+        "label": "Найруулах",
+        "description": "Зорилтот хэллэгийг богино бодит хариултад ашиглана."
+      },
+      "conversation": {
+        "label": "Хариулах",
+        "description": "Бодит ярианы нөхцөлд тохирсон хариулт өгнө."
+      },
+      "review": {
+        "label": "Давтах",
+        "description": "Дараагийн алхам руу орохоос өмнө сул хэсэг, алдаагаа засна."
+      }
+    }
+  },
+  "instructions": {
+    "grammarTip": "Дүрмийг уншаад богино шалгалтад хариулна уу.",
+    "multipleChoice": "Зөв хариултыг сонгоно уу.",
+    "tapOrder": "Үгийг зөв дарааллаар товшино уу.",
+    "shortText": "Богино хариултаа бичнэ үү.",
+    "listenSelect": "Сонсож байгаад зөв сонголтыг сонгоно уу.",
+    "listenType": "Сонссон үгээ бичнэ үү.",
+    "speakRepeat": "Сонссон хэллэгийг чанга давтан хэлнэ үү.",
+    "guidedWriting": "Зорилтот хэллэг ашиглан богино хариулт бичнэ үү.",
+    "conversationReply": "Ярианы асуултад хариулна уу."
+  },
+  "actions": {
+    "submit": "Илгээх",
+    "retry": "Дахин оролдох",
+    "continue": "Үргэлжлүүлэх",
+    "clear": "Цэвэрлэх",
+    "answer": "Хариулт",
+    "tapInOrder": "Дарааллын дагуу сонгоно уу.",
+    "shortTextPlaceholder": "Хариултаа энд бичнэ үү",
+    "listenTypePlaceholder": "Сонссон үгээ бичнэ үү",
+    "writingPlaceholder": "Хариултаа энд бичнэ үү",
+    "conversationPlaceholder": "Хариултаа энд бичнэ үү",
+    "replayAudio": "Аудио дахин тоглуулах",
+    "playbackRate": "{{rate}}x хурд",
+    "returnToPath": "Сургалтын зам руу буцах",
+    "finishNow": "Хичээлийг дуусгах"
+  },
+  "audio": {
+    "instructions": "Аудиог сонсоод тохирох хариултыг сонгоно уу.",
+    "typeInstructions": "Анхааралтай сонсоод сонссон үг эсвэл хамгийн ойр утгыг бичнэ үү.",
+    "controls": {
+      "replay": "Дахин тоглуулах",
+      "retry": "Аудиог дахин оролдох",
+      "speedToggle": "Хурд: {{speed}}",
+      "speedNormal": "Хэвийн",
+      "speedSlow": "Удаан"
+    },
+    "status": {
+      "idle": "Аудио эхлээгүй",
+      "loading": "Аудио бэлтгэж байна...",
+      "ready": "Аудио бэлэн",
+      "playing": "Аудио тоглож байна...",
+      "error": "Аудио боломжгүй"
+    },
+    "transcriptLabel": "Бичвэр",
+    "errors": {
+      "missingAsset": "Энэ дасгалын аудио эх сурвалж олдсонгүй.",
+      "playbackUnavailable": "Аудио тоглуулах боломжгүй байна. Дахин оролдоно уу."
+    }
+  },
+  "speaking": {
+    "referenceLabel": "Жишиг хэллэг",
+    "attempt": "{{total}}-оос {{current}} оролдлого",
+    "attemptLimitReached": "{{limit}} оролдлого дууссан тул дараах алхам руу үргэлжлүүлнэ үү.",
+    "recordingReady": "Дуу бичлэг бэлэн боллоо. Илгээж үнэлгээ авна уу.",
+    "permission": {
+      "prompt": "Микрофоны зөвшөөрөл өгөхөд таны дууны оролдлогыг шалгаж, шууд зөвлөгөө өгнө.",
+      "denied": "Микрофоны зөвшөөрөл хаалттай байна. Зөвшөөрлийг нээгээд дахин оролдоно уу эсвэл микрофонгүй үргэлжлүүлнэ үү.",
+      "unavailable": "Энэ төхөөрөмж дээр микрофоноор бичлэг хийх боломжгүй байна. Та микрофонгүйгээр үргэлжлүүлж болно."
+    },
+    "actions": {
+      "requestPermission": "Микрофон нээх",
+      "continueWithoutMic": "Микрофонгүй үргэлжлүүлэх",
+      "record": "Дуу бичих",
+      "retryRecording": "Бичлэгээ дахин хийх"
+    }
+  },
+  "feedback": {
+    "correctTitle": "Зөв хариуллаа",
+    "incorrectTitle": "Дахин оролдоорой",
+    "attempt": "{{count}} дахь оролдлого",
+    "nextAction": "Дараагийн алхам: {{action}}",
+    "hints": {
+      "greetingChoice": "Өдрийн эхний эелдэг мэндчилгээг сонгоно уу.",
+      "orderGreeting": "Эхлээд мэндчилгээ, дараа нь асуултын бүтэц орно.",
+      "shortGreeting": "Нэг үгтэй энгийн мэндчилгээ ашиглана.",
+      "routineChoice": "Өглөөний мэндчилгээг ялгаж сонгоно уу.",
+      "listenGreeting": "Сонссон хэллэгт хамгийн ойр сонголтыг авна.",
+      "listenType": "Нэг удаа дахин сонсоод гол үгсийг бичээрэй.",
+      "shortRoutine": "Өглөөний мэндчилгээний бүтэн хэллэгийг бичнэ.",
+      "orderSupport": "Хүсэлт илэрхийлэхдээ can -> you -> help me дараалалтай байна.",
+      "listenSupport": "Тусламж хүссэн агуулгатай сонголтыг сонгоно уу.",
+      "speakingGreeting": "Жишиг хэллэгийн эхний үгийг тод дуудаж, жигд хэмнэлээр давтана уу.",
+      "grammarTip": "Дүрмийг уншаад хамгийн зөв англи бүтэцтэй өгүүлбэрийг сонгоно уу.",
+      "guidedWriting": "Шаардлагатай хэллэгийг ашиглан бүтэн өгүүлбэр бичнэ үү.",
+      "conversationReply": "Ярианд тохирсон, хичээлийн хэллэг орсон хариулт бичнэ үү."
+    },
+    "explanations": {
+      "selection": {
+        "noChoice": "Эхлээд нэг сонголт хийгээд дахин оролдоно уу.",
+        "invalidChoice": "Энэ сонголт танигдсангүй. Жагсаалтаас дахин сонгоно уу.",
+        "wrongChoice": "Энэ сонголтын утга тохирохгүй байна. Түлхүүр үгийг дахин харьцуулна уу."
+      },
+      "order": {
+        "empty": "Үгсийг дарааллаар сонгоод хариугаа бүрдүүлээрэй.",
+        "missingOrExtra": "Зарим үг дутуу эсвэл илүү байна. Бүх үгийг зөв тоогоор ашиглана уу.",
+        "reversed": "Дараалал эсрэгээрээ байна. Эхнээс нь зөв эрэмбэлнэ үү.",
+        "invalidToken": "Энэ дараалалд тохирохгүй үг орсон байна. Зөв үгийг сонгоно уу.",
+        "wrongOrder": "Үгсийн дарааллыг дахин шалгаад оролдоно уу."
+      },
+      "shortText": {
+        "empty": "Хариултаа хоосон үлдээлгүй богино бичнэ үү.",
+        "caseMismatch": "Энэ даалгаварт том, жижиг үсгийг яг тааруулна уу.",
+        "punctuationMismatch": "Тэмдэгт дутуу байна. Цэг, тэмдэглэгээг шалгаарай."
+      },
+      "rubric": {
+        "tooShort": "Илгээхийн өмнө арай дэлгэрэнгүй бичнэ үү.",
+        "missingPhrase": "Шаардлагатай хичээлийн хэллэгээс нэгийг оруулна уу.",
+        "missingGrammar": "Зорилтот дүрмийн бүтцийг хариултдаа ашиглана уу.",
+        "missingPunctuation": "Хариултаа цэг эсвэл тэмдэгтээр төгсгөнө үү."
+      }
+    },
+    "reinforcement": {
+      "greetingChoice": "Сайн байна, үндсэн мэндчилгээг зөв сонголоо.",
+      "orderGreeting": "Үгийн дарааллыг зөв бүрдүүллээ.",
+      "shortGreeting": "Богино мэндчилгээг зөв бичлээ.",
+      "routineChoice": "Өглөөний хэллэгийг зөв ялгалаа.",
+      "listenGreeting": "Сонсголын даалгаврыг зөв гүйцэтгэлээ.",
+      "listenType": "Аудионы гол үгсийг зөв сонслоо.",
+      "shortRoutine": "Өдөр тутмын богино хэллэгийг зөв бичлээ.",
+      "orderSupport": "Тусламж хүсэх өгүүлбэрийн дараалал зөв байна.",
+      "listenSupport": "Тусламжийн сонсголын сонголтыг зөв хийлээ.",
+      "speakingGreeting": "Дуу авиа тод, хэмнэл сайн байлаа.",
+      "grammarTip": "Дүрмийн бүтцийг зөв хэрэглэж чадлаа.",
+      "guidedWriting": "Бичгийн хариулт хичээлийн зорилтыг ашиглалаа.",
+      "conversationReply": "Хариулт ярианы нөхцөлд тохирлоо."
+    }
+  },
+  "grammar": {
+    "ruleLabel": "Дүрмийн дүрэм",
+    "default": {
+      "rule": "Англи өгүүлбэрийн энгийн дараалал: эзэн + үйл үг + тусагдахуун.",
+      "explanation": "Англи хэлэнд ихэвчлэн эхлээд хэн, дараа нь юу хийж байгааг хэлдэг. Энэ нь монголоос үгчлэн буруу орчуулахаас сэргийлнэ.",
+      "exampleOne": "I need water.",
+      "exampleTwo": "Can you help me?",
+      "commonMistake": "Түгээмэл алдаа: монгол хэлний төгсгөл, үгийн дарааллыг англи өгүүлбэрт шууд оруулах.",
+      "checkPrompt": "Аль өгүүлбэр англи үгийн зөв дараалалтай вэ?",
+      "correct": "I need water.",
+      "distractorOne": "Water need I.",
+      "distractorTwo": "I water need."
+    }
+  },
+  "writing": {
+    "scenarioLabel": "Бичгийн даалгавар",
+    "rubricHint": "Доод тал нь {{minWords}} үг бичнэ үү. Оруулах хэллэг: {{phrases}}.",
+    "default": {
+      "scenario": "Өнөөдөр танд юу хэрэгтэй талаар нэг богино англи өгүүлбэр бичнэ үү.",
+      "modelAnswer": "I need water today."
+    }
+  },
+  "conversation": {
+    "scenarioLabel": "Яриа",
+    "default": {
+      "scenario": "Танд тусламж хэрэгтэй эсэхийг асуусан хүнд хариулна уу.",
+      "speakerLine": "Can I help you?"
+    }
+  },
+  "reaction": {
+    "correctBadge": "Амжилттай",
+    "correctTitle": "Сайн хийлээ",
+    "correctBody": "Дараагийн алхам руу итгэлтэй шилжихэд бэлэн байна.",
+    "completionBadge": "Хичээл дууслаа",
+    "completionTitle": "Ахиц тань баталгаажлаа",
+    "completionBody": "Энэ хичээлийн ахиц хадгалагдлаа. Одоо замын дараагийн алхам руу шилжиж болно."
+  },
+  "prompts": {
+    "greetingChoice": "“Сайн уу” гэсэн утгатай хэллэгийг сонгоно уу.",
+    "orderGreeting": "Дараах үгсээр “Hello, how are you?” өгүүлбэрийг бүрдүүлнэ үү.",
+    "shortGreeting": "Англиар мэндчилгээний нэг үг бичнэ үү.",
+    "routineChoice": "Өглөөний мэндчилгээний зөв сонголтыг сонгоно уу.",
+    "listenGreeting": "Сонссон мэндчилгээнд тохирох сонголтыг авна уу.",
+    "shortRoutine": "“Good morning” хэллэгийг бичнэ үү.",
+    "speakingGreeting": "Жишиг хэллэгийг сонсоод яг адил давтаж хэлнэ үү.",
+    "orderSupport": "“Can you help me?” өгүүлбэрийг зөв дарааллаар тавина уу.",
+    "listenSupport": "Сонссон тусламж хүсэлтэд тохирох сонголтыг сонгоно уу."
+  },
+  "reference": {
+    "speakingGreeting": "Hello there!"
+  },
+  "choices": {
+    "hello": "Hello",
+    "thanks": "Thanks",
+    "goodbye": "Goodbye",
+    "goodMorning": "Good morning",
+    "goodNight": "Good night",
+    "sorry": "Sorry",
+    "helloThere": "Hello there",
+    "seeYou": "See you later",
+    "thankYou": "Thank you",
+    "whereBus": "Where is the bus stop?",
+    "helpMePlease": "Please help me",
+    "goodEvening": "Good evening"
+  },
+  "tokens": {
+    "hello": "Hello,",
+    "how": "how",
+    "areYou": "are you?",
+    "can": "Can",
+    "you": "you",
+    "helpMe": "help me?"
+  },
+  "status": {
+    "replayCount": "Дахин тоглуулсан тоо: {{count}}"
+  },
+  "resume": {
+    "recoveryHint": "Хэрэв хадгалсан явц танигдахгүй бол хичээл аюулгүйгээр шинээр эхэлнэ.",
+    "restoredNotice": "Түр хадгалсан явцаас өмнөх алхам сэргээгдлээ.",
+    "fallbackFreshStart": "Хуучин хадгалалт тохирохгүй тул хичээлийг эхнээс нь нээлээ."
+  },
+  "transcript": {
+    "greeting1": "Hello there!",
+    "support1": "Please help me."
+  },
+  "englishCourse": {
+    "greetingsHello": {
+      "prompts": {
+        "chooseHello": "“Сайн уу” гэсэн утгатай англи хэллэгийг сонгоно уу.",
+        "buildMyName": "“Намайг Сараа гэдэг” өгүүлбэрийг англиар бүтээнэ үү.",
+        "typeHello": "“Сайн уу” гэсэн англи үгийг бичнэ үү.",
+        "chooseNiceMeet": "“Танилцсандаа таатай байна” гэсэн хэллэгийг сонгоно уу.",
+        "listenNiceMeet": "Сонссон танилцах хэллэгийг сонгоно уу.",
+        "speakIntroduction": "Өөрийгөө танилцуулах өгүүлбэрийг дагаж хэлнэ үү.",
+        "buildFromMongolia": "“Би Монголоос ирсэн” өгүүлбэрийг англиар бүтээнэ үү.",
+        "listenFromMongolia": "Сонссон гарал үүслийн өгүүлбэрийг сонгоно уу."
+      },
+      "choices": {
+        "hello": "Hello",
+        "thanks": "Thanks",
+        "goodbye": "Goodbye",
+        "niceMeet": "Nice to meet you",
+        "goodNight": "Good night",
+        "whereBus": "Where is the bus stop?",
+        "thankYou": "Thank you",
+        "goodMorning": "Good morning",
+        "helpMePlease": "Please help me",
+        "fromMongolia": "I am from Mongolia"
+      },
+      "tokens": {
+        "my": "My",
+        "name": "name",
+        "is": "is",
+        "sara": "Sara",
+        "i": "I",
+        "am": "am",
+        "from": "from",
+        "mongolia": "Mongolia"
+      },
+      "transcript": {
+        "niceMeet": "Nice to meet you.",
+        "fromMongolia": "I am from Mongolia."
+      },
+      "reference": {
+        "helloMyNameSara": "Hello, my name is Sara."
+      }
+    },
+    "greetingsQuestions": {
+      "prompts": {
+        "chooseNameQuestion": "Нэр асуух зөв англи асуултыг сонгоно уу.",
+        "buildWhereFrom": "“Та хаанаас ирсэн бэ?” асуултыг англиар бүтээнэ үү.",
+        "typeNameQuestion": "“Таны нэр хэн бэ?” асуултыг англиар бичнэ үү.",
+        "chooseFromMongolia": "“Би Монголоос ирсэн” гэсэн өгүүлбэрийг сонгоно уу.",
+        "listenWhereFrom": "Сонссон гарал асуух асуултыг сонгоно уу.",
+        "speakNameQuestion": "Нэр асуух асуултыг дагаж хэлнэ үү.",
+        "buildLiveUlaanbaatar": "“Би Улаанбаатарт амьдардаг” өгүүлбэрийг англиар бүтээнэ үү.",
+        "listenLiveUlaanbaatar": "Сонссон амьдардаг газрын өгүүлбэрийг сонгоно уу."
+      },
+      "choices": {
+        "whatName": "What is your name?",
+        "goodMorning": "Good morning",
+        "thankYou": "Thank you",
+        "fromMongolia": "I am from Mongolia",
+        "goodbye": "Goodbye",
+        "sorry": "Sorry",
+        "whereFrom": "Where are you from?",
+        "niceMeet": "Nice to meet you",
+        "goodNight": "Good night",
+        "liveUlaanbaatar": "I live in Ulaanbaatar",
+        "whereBus": "Where is the bus stop?"
+      },
+      "tokens": {
+        "where": "Where",
+        "are": "are",
+        "you": "you",
+        "from": "from?",
+        "i": "I",
+        "live": "live",
+        "in": "in",
+        "ulaanbaatar": "Ulaanbaatar"
+      },
+      "transcript": {
+        "whereFrom": "Where are you from?",
+        "liveUlaanbaatar": "I live in Ulaanbaatar."
+      },
+      "reference": {
+        "whatName": "What is your name?"
+      }
+    },
+    "greetingsReview": {
+      "prompts": {
+        "chooseIntro": "Өөрийгөө танилцуулах зөв өгүүлбэрийг сонгоно уу.",
+        "buildNiceMeet": "“Танилцсандаа таатай байна” хэллэгийг англиар бүтээнэ үү.",
+        "typeFromMongolia": "“Би Монголоос ирсэн” өгүүлбэрийг англиар бичнэ үү.",
+        "chooseWhereFrom": "Гарал үүслийг асуух асуултыг сонгоно уу.",
+        "listenIntro": "Сонссон танилцуулгыг сонгоно уу.",
+        "speakWhereFrom": "Гарал үүслийг асуух асуултыг дагаж хэлнэ үү.",
+        "buildMyName": "“Намайг Болд гэдэг” өгүүлбэрийг англиар бүтээнэ үү.",
+        "listenMyNameBold": "Сонссон нэрийн танилцуулгыг сонгоно уу."
+      },
+      "choices": {
+        "helloMyNameSara": "Hello, my name is Sara",
+        "whereBus": "Where is the bus stop?",
+        "goodNight": "Good night",
+        "whereFrom": "Where are you from?",
+        "goodbye": "Goodbye",
+        "thanks": "Thanks",
+        "helpMePlease": "Please help me",
+        "goodMorning": "Good morning",
+        "myNameBold": "My name is Bold",
+        "goodEvening": "Good evening",
+        "thankYou": "Thank you"
+      },
+      "tokens": {
+        "nice": "Nice",
+        "to": "to",
+        "meet": "meet",
+        "you": "you",
+        "my": "My",
+        "name": "name",
+        "is": "is",
+        "bold": "Bold"
+      },
+      "transcript": {
+        "helloMyNameSara": "Hello, my name is Sara.",
+        "myNameBold": "My name is Bold."
+      },
+      "reference": {
+        "whereFrom": "Where are you from?"
+      }
+    },
+    "routineStart": {
+      "prompts": {
+        "chooseWakeUp": "“Би сэрдэг” гэсэн өгүүлбэрийг сонгоно уу.",
+        "buildEatBreakfast": "“Би өглөөний цайгаа уудаг” өгүүлбэрийг англиар бүтээнэ үү.",
+        "typeWakeUp": "“Би сэрдэг” өгүүлбэрийг англиар бичнэ үү.",
+        "chooseGoWork": "“Би ажил руу явдаг” өгүүлбэрийг сонгоно уу.",
+        "listenBreakfast": "Сонссон өглөөний хэвшлийн өгүүлбэрийг сонгоно уу.",
+        "speakWakeUp": "Өдрийн эхлэлийн өгүүлбэрийг дагаж хэлнэ үү.",
+        "buildGoSchool": "“Би сургууль руу явдаг” өгүүлбэрийг англиар бүтээнэ үү.",
+        "listenGoSchool": "Сонссон сургуультай холбоотой өгүүлбэрийг сонгоно уу."
+      },
+      "choices": {
+        "wakeUp": "I wake up",
+        "goodbye": "Goodbye",
+        "sorry": "Sorry",
+        "goWork": "I go to work",
+        "goodNight": "Good night",
+        "thankYou": "Thank you",
+        "eatBreakfast": "I eat breakfast",
+        "whereFrom": "Where are you from?",
+        "goSchool": "I go to school",
+        "niceMeet": "Nice to meet you",
+        "whereBus": "Where is the bus stop?"
+      },
+      "tokens": {
+        "i": "I",
+        "eat": "eat",
+        "breakfast": "breakfast",
+        "go": "go",
+        "to": "to",
+        "school": "school"
+      },
+      "transcript": {
+        "eatBreakfast": "I eat breakfast.",
+        "goSchool": "I go to school."
+      },
+      "reference": {
+        "wakeUp": "I wake up."
+      }
+    },
+    "routineSupport": {
+      "prompts": {
+        "chooseHelp": "Тусламж хүсэх зөв англи өгүүлбэрийг сонгоно уу.",
+        "buildNeedWater": "“Надад ус хэрэгтэй” өгүүлбэрийг англиар бүтээнэ үү.",
+        "typeHelp": "“Та надад тусалж чадах уу?” асуултыг англиар бичнэ үү.",
+        "chooseSpeakSlowly": "“Удаан ярьж өгнө үү” гэсэн хэллэгийг сонгоно уу.",
+        "listenNeedWater": "Сонссон хэрэгцээний өгүүлбэрийг сонгоно уу.",
+        "speakHelp": "Тусламж хүсэх асуултыг дагаж хэлнэ үү.",
+        "buildBusStop": "“Автобусны буудал хаана вэ?” асуултыг англиар бүтээнэ үү.",
+        "listenBusStop": "Сонссон чиглэл асуух асуултыг сонгоно уу."
+      },
+      "choices": {
+        "canHelp": "Can you help me?",
+        "goodMorning": "Good morning",
+        "goodbye": "Goodbye",
+        "speakSlowly": "Please speak slowly",
+        "goodNight": "Good night",
+        "niceMeet": "Nice to meet you",
+        "needWater": "I need water",
+        "fromMongolia": "I am from Mongolia",
+        "thankYou": "Thank you",
+        "whereBus": "Where is the bus stop?",
+        "hello": "Hello",
+        "sorry": "Sorry"
+      },
+      "tokens": {
+        "i": "I",
+        "need": "need",
+        "water": "water",
+        "where": "Where",
+        "is": "is",
+        "the": "the",
+        "busStop": "bus stop?"
+      },
+      "transcript": {
+        "needWater": "I need water.",
+        "whereBus": "Where is the bus stop?"
+      },
+      "reference": {
+        "canHelp": "Can you help me?"
+      }
+    },
+    "routineReview": {
+      "prompts": {
+        "chooseDailyNeed": "Өдөр тутмын хэрэгцээг хэлсэн өгүүлбэрийг сонгоно уу.",
+        "buildCanHelp": "“Та надад тусалж чадах уу?” асуултыг англиар бүтээнэ үү.",
+        "typeBusStop": "“Автобусны буудал хаана вэ?” асуултыг англиар бичнэ үү.",
+        "chooseMorning": "Өглөөний мэндчилгээний зөв хэллэгийг сонгоно уу.",
+        "listenCanHelp": "Сонссон тусламжийн асуултыг сонгоно уу.",
+        "speakNeedWater": "Хэрэгцээгээ хэлэх өгүүлбэрийг дагаж хэлнэ үү.",
+        "buildPleaseSlowly": "“Удаан ярьж өгнө үү” хэллэгийг англиар бүтээнэ үү.",
+        "listenSpeakSlowly": "Сонссон удаан ярих хүсэлтийг сонгоно уу."
+      },
+      "choices": {
+        "needWater": "I need water",
+        "goodbye": "Goodbye",
+        "goodNight": "Good night",
+        "goodMorning": "Good morning",
+        "sorry": "Sorry",
+        "canHelp": "Can you help me?",
+        "wakeUp": "I wake up",
+        "fromMongolia": "I am from Mongolia",
+        "speakSlowly": "Please speak slowly",
+        "niceMeet": "Nice to meet you",
+        "goodEvening": "Good evening"
+      },
+      "tokens": {
+        "can": "Can",
+        "you": "you",
+        "help": "help",
+        "me": "me?",
+        "please": "Please",
+        "speak": "speak",
+        "slowly": "slowly"
+      },
+      "transcript": {
+        "canHelp": "Can you help me?",
+        "speakSlowly": "Please speak slowly."
+      },
+      "reference": {
+        "needWater": "I need water."
+      }
+    },
+    "foodOrder": {
+      "prompts": {
+        "chooseTea": "Цай захиалах өгүүлбэрийг сонгоно уу.",
+        "buildWantTea": "“Би цай хүсэж байна” өгүүлбэрийг англиар бүтээнэ үү.",
+        "typeWantTea": "“Би цай хүсэж байна” өгүүлбэрийг англиар бичнэ үү.",
+        "chooseHowMuch": "Үнэ асуух асуултыг сонгоно уу.",
+        "listenMenu": "Сонссон цэс хүсэх хэллэгийг сонгоно уу.",
+        "speakWantTea": "Цай захиалах өгүүлбэрийг дагаж хэлнэ үү.",
+        "buildHowMuch": "“Энэ хэд вэ?” асуултыг англиар бүтээнэ үү.",
+        "listenHowMuch": "Сонссон үнэ асуух асуултыг сонгоно уу."
+      },
+      "choices": {
+        "wantTea": "I want tea",
+        "goodbye": "Goodbye",
+        "wakeUp": "I wake up",
+        "howMuch": "How much is this?",
+        "whereFrom": "Where are you from?",
+        "goodNight": "Good night",
+        "menuPlease": "Menu, please",
+        "canHelp": "Can you help me?",
+        "goodMorning": "Good morning",
+        "needWater": "I need water",
+        "niceMeet": "Nice to meet you"
+      },
+      "tokens": {
+        "i": "I",
+        "want": "want",
+        "tea": "tea",
+        "how": "How",
+        "much": "much",
+        "is": "is",
+        "this": "this?"
+      },
+      "transcript": {
+        "menuPlease": "Menu, please.",
+        "howMuch": "How much is this?"
+      },
+      "reference": {
+        "wantTea": "I want tea."
+      }
+    },
+    "numbersTime": {
+      "prompts": {
+        "chooseThree": "Гурав гэсэн тоог сонгоно уу.",
+        "buildWhatTime": "“Цаг хэд болж байна?” асуултыг англиар бүтээнэ үү.",
+        "typeSeven": "“Долоо” гэж англиар бичнэ үү.",
+        "chooseAtSeven": "“Долоон цагт” гэсэн хэллэгийг сонгоно уу.",
+        "listenWhatTime": "Сонссон цаг асуух асуултыг сонгоно уу.",
+        "speakAtSeven": "Цагийн хэллэгийг дагаж хэлнэ үү.",
+        "buildIHaveTwo": "“Надад хоёр тасалбар байна” өгүүлбэрийг англиар бүтээнэ үү.",
+        "listenTwoTickets": "Сонссон тасалбарын өгүүлбэрийг сонгоно уу."
+      },
+      "choices": {
+        "three": "Three",
+        "tea": "Tea",
+        "friend": "Friend",
+        "atSeven": "At seven",
+        "fromMongolia": "I am from Mongolia",
+        "goodbye": "Goodbye",
+        "whatTime": "What time is it?",
+        "whereBus": "Where is the bus stop?",
+        "thankYou": "Thank you",
+        "twoTickets": "I have two tickets",
+        "wakeUp": "I wake up",
+        "sorry": "Sorry"
+      },
+      "tokens": {
+        "what": "What",
+        "time": "time",
+        "is": "is",
+        "it": "it?",
+        "i": "I",
+        "have": "have",
+        "two": "two",
+        "tickets": "tickets"
+      },
+      "transcript": {
+        "whatTime": "What time is it?",
+        "twoTickets": "I have two tickets."
+      },
+      "reference": {
+        "atSeven": "At seven."
+      }
+    },
+    "foodTimeReview": {
+      "prompts": {
+        "chooseOrder": "Хоол захиалсан өгүүлбэрийг сонгоно уу.",
+        "buildMenuPlease": "“Цэс өгнө үү” хэллэгийг англиар бүтээнэ үү.",
+        "typeHowMuch": "“Энэ хэд вэ?” асуултыг англиар бичнэ үү.",
+        "chooseTime": "Цаг асуух асуултыг сонгоно уу.",
+        "listenAtSeven": "Сонссон цагийн хэллэгийг сонгоно уу.",
+        "speakHowMuch": "Үнэ асуух асуултыг дагаж хэлнэ үү.",
+        "buildAtSeven": "“Долоон цагт” хэллэгийг англиар бүтээнэ үү.",
+        "listenWantTea": "Сонссон захиалгын өгүүлбэрийг сонгоно уу."
+      },
+      "choices": {
+        "wantTea": "I want tea",
+        "goodNight": "Good night",
+        "whereFrom": "Where are you from?",
+        "whatTime": "What time is it?",
+        "hello": "Hello",
+        "helpMePlease": "Please help me",
+        "atSeven": "At seven",
+        "goodbye": "Goodbye",
+        "niceMeet": "Nice to meet you",
+        "canHelp": "Can you help me?",
+        "goodMorning": "Good morning"
+      },
+      "tokens": {
+        "menu": "Menu,",
+        "please": "please",
+        "at": "At",
+        "seven": "seven"
+      },
+      "transcript": {
+        "atSeven": "At seven.",
+        "wantTea": "I want tea."
+      },
+      "reference": {
+        "howMuch": "How much is this?"
+      }
+    },
+    "familyPeople": {
+      "prompts": {
+        "chooseFamily": "Гэр бүлийн тухай өгүүлбэрийг сонгоно уу.",
+        "buildSheMother": "“Тэр миний ээж” өгүүлбэрийг англиар бүтээнэ үү.",
+        "typeFriend": "“Найз” гэж англиар бичнэ үү.",
+        "chooseFriend": "“Миний найз” гэсэн хэллэгийг сонгоно уу.",
+        "listenFamily": "Сонссон гэр бүлийн өгүүлбэрийг сонгоно уу.",
+        "speakMyFamily": "Гэр бүлийн өгүүлбэрийг дагаж хэлнэ үү.",
+        "buildMyFriend": "“Энэ миний найз” өгүүлбэрийг англиар бүтээнэ үү.",
+        "listenMyFriend": "Сонссон найзын тухай өгүүлбэрийг сонгоно уу."
+      },
+      "choices": {
+        "myFamily": "My family",
+        "tea": "Tea",
+        "busStop": "Bus stop",
+        "myFriend": "My friend",
+        "whereBus": "Where is the bus stop?",
+        "goodNight": "Good night",
+        "needWater": "I need water",
+        "goodbye": "Goodbye",
+        "thankYou": "Thank you",
+        "whatTime": "What time is it?"
+      },
+      "tokens": {
+        "she": "She",
+        "is": "is",
+        "my": "my",
+        "mother": "mother",
+        "this": "This",
+        "friend": "friend"
+      },
+      "transcript": {
+        "myFamily": "My family.",
+        "myFriend": "This is my friend."
+      },
+      "reference": {
+        "myFamily": "My family."
+      }
+    },
+    "travelPlaces": {
+      "prompts": {
+        "chooseHotel": "Зочид буудал асуух асуултыг сонгоно уу.",
+        "buildGoLeft": "“Зүүн тийш яв” хэллэгийг англиар бүтээнэ үү.",
+        "typeNearBank": "“Банкны ойролцоо” гэж англиар бичнэ үү.",
+        "chooseNearBank": "“Банкны ойролцоо” гэсэн хэллэгийг сонгоно уу.",
+        "listenHotel": "Сонссон зочид буудлын асуултыг сонгоно уу.",
+        "speakWhereHotel": "Зочид буудал асуух асуултыг дагаж хэлнэ үү.",
+        "buildNearBank": "“Банкны ойролцоо” хэллэгийг англиар бүтээнэ үү.",
+        "listenGoLeft": "Сонссон чиглэлийг сонгоно уу."
+      },
+      "choices": {
+        "whereHotel": "Where is the hotel?",
+        "myFamily": "My family",
+        "goodMorning": "Good morning",
+        "nearBank": "Near the bank",
+        "wantTea": "I want tea",
+        "sorry": "Sorry",
+        "myFriend": "My friend",
+        "goodbye": "Goodbye",
+        "goLeft": "Go left",
+        "twoTickets": "I have two tickets",
+        "niceMeet": "Nice to meet you"
+      },
+      "tokens": {
+        "go": "Go",
+        "left": "left",
+        "near": "Near",
+        "the": "the",
+        "bank": "bank"
+      },
+      "transcript": {
+        "whereHotel": "Where is the hotel?",
+        "goLeft": "Go left."
+      },
+      "reference": {
+        "whereHotel": "Where is the hotel?"
+      }
+    },
+    "basicConversationCheckpoint": {
+      "prompts": {
+        "chooseUsefulQuestion": "Аялалд хэрэгтэй асуултыг сонгоно уу.",
+        "buildNeedWater": "“Надад ус хэрэгтэй” өгүүлбэрийг англиар бүтээнэ үү.",
+        "typeCanHelp": "“Та надад тусалж чадах уу?” асуултыг англиар бичнэ үү.",
+        "chooseFamilySentence": "Гэр бүлийн өгүүлбэрийг сонгоно уу.",
+        "listenMixed": "Сонссон тусламжийн асуултыг сонгоно уу.",
+        "speakFinal": "Аяллын төгсгөлийн асуултыг дагаж хэлнэ үү.",
+        "buildPleaseSlowly": "“Удаан ярьж өгнө үү” хэллэгийг англиар бүтээнэ үү.",
+        "listenFinal": "Сонссон удаан ярих хүсэлтийг сонгоно уу."
+      },
+      "choices": {
+        "whereHotel": "Where is the hotel?",
+        "goodNight": "Good night",
+        "tea": "Tea",
+        "myFamily": "My family",
+        "whereFrom": "Where are you from?",
+        "sorry": "Sorry",
+        "canHelp": "Can you help me?",
+        "atSeven": "At seven",
+        "goodbye": "Goodbye",
+        "speakSlowly": "Please speak slowly",
+        "wantTea": "I want tea",
+        "myFriend": "My friend"
+      },
+      "tokens": {
+        "i": "I",
+        "need": "need",
+        "water": "water",
+        "please": "Please",
+        "speak": "speak",
+        "slowly": "slowly"
+      },
+      "transcript": {
+        "canHelp": "Can you help me?",
+        "speakSlowly": "Please speak slowly."
+      },
+      "reference": {
+        "whereHotel": "Where is the hotel?"
+      }
+    }
+  },
+  "session": {
+    "completeTitle": "Хичээл амжилттай дууслаа",
+    "completeBody": "{{total}} даалгавраас {{score}} оноо авлаа.",
+    "completeScoreSummary": "Оноо: {{score}}/{{total}}",
+    "completeAccuracySummary": "Нарийвчлал: {{accuracy}}%",
+    "completeNextAction": "Одоо замын дараагийн хичээлийг үргэлжлүүлж болно."
+  }
+}

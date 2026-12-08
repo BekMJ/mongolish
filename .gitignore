@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Local Codex/GSD workspace state
+.codex/
+.planning/debug/
+
+# Local package manager cache
+.pnpm-store/
+
+# Unrelated local document
+proposal.tex

@@ -1,0 +1,23 @@
+{
+  "speaking": {
+    "hints": {
+      "good": "Your pronunciation is very clear. Keep the same rhythm.",
+      "improving": "Good progress. Make the ending sounds a little clearer.",
+      "needsWorkClarity": "Say the main sounds more slowly and clearly, then try again.",
+      "needsWorkRhythm": "Do not rush. Keep a steady rhythm between words and try again.",
+      "technicalPermissionDenied": "Pronunciation could not be scored because microphone permission is blocked.",
+      "technicalUnavailable": "Microphone recording is unavailable. Check your device settings.",
+      "technicalTimeout": "The scoring service took too long. Try again.",
+      "technicalError": "A technical error happened while checking pronunciation. Try again.",
+      "fallback": "This attempt could not be scored. Try again."
+    },
+    "reinforcement": {
+      "good": "Excellent. You said this phrase confidently.",
+      "improving": "Good work. The next attempt can be even clearer."
+    },
+    "explanations": {
+      "needsWork": "A small adjustment to sound clarity and rhythm will make this easier to understand.",
+      "technical": "A pronunciation score could not be calculated for this attempt."
+    }
+  }
+}

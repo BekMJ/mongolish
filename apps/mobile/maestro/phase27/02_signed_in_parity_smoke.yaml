@@ -1,0 +1,21 @@
+appId: com.anonymous.nomadlingo-mobile
+name: "Phase 27 signed-in parity smoke"
+---
+- launchApp:
+    stopApp: false
+- assertVisible:
+    id: "course-path-screen"
+- assertVisible:
+    id: "journey-overview-card"
+- assertVisible:
+    id: "journey-sync-status"
+- assertVisible:
+    id: "journey-stage-survival_basics"
+- tapOn:
+    id: "journey-node-lesson-greetings-hello"
+- assertVisible:
+    id: "lesson-objective-screen"
+- tapOn:
+    id: "lesson-objective-start"
+- assertVisible:
+    id: "lesson-screen-shell"

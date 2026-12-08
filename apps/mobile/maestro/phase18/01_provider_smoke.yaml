@@ -1,0 +1,28 @@
+appId: com.anonymous.nomadlingo-mobile
+name: "Phase 18 provider seam smoke"
+---
+- launchApp:
+    stopApp: false
+- runFlow:
+    when:
+      visible: "Continue"
+    commands:
+      - tapOn: "Continue"
+- assertVisible:
+    id: "home-page-shell"
+- tapOn:
+    id: "home-destination-curriculum"
+- assertVisible:
+    id: "course-path-screen"
+- assertVisible:
+    id: "course-pack-unit-basics-connection"
+- tapOn:
+    id: "course-unit-primary-action-unit-basics-connection"
+- assertVisible:
+    id: "lesson-objective-screen"
+- tapOn:
+    id: "lesson-objective-start"
+- assertVisible:
+    id: "lesson-screen-shell"
+- assertVisible:
+    id: "lesson-progress-track"

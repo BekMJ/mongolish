@@ -1,0 +1,28 @@
+{
+  "shell": {
+    "appName": "Mongolish",
+    "routes": {
+      "loading": "Loading",
+      "onboarding": "Onboarding",
+      "auth": "Sign In",
+      "home": "Home",
+      "account": "Account & Privacy",
+      "privacyPolicy": "Privacy Policy"
+    },
+    "content": {
+      "loading": "Starting app shell.",
+      "onboarding": "Continue with the Mongolian-first onboarding flow.",
+      "auth": "Sign in to continue your learning journey.",
+      "home": "Your learning home screen is ready."
+    }
+  },
+  "glossary": {
+    "lesson": "Lesson",
+    "unit": "Unit",
+    "streak": "Streak",
+    "goal": "Goal"
+  },
+  "navigation": {
+    "back": "Back"
+  }
+}

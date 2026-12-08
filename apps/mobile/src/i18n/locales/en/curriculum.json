@@ -1,0 +1,308 @@
+{
+  "home": {
+    "openPathCta": "Open learning path"
+  },
+  "coursePath": {
+    "navTitle": "Learning path",
+    "title": "Beginner program",
+    "subtitle": "Unlock each unit in order, preview your goal, and start the lesson that fits your next step.",
+    "syncStatusTitle": "Progress sync",
+    "syncStatusEyebrow": "Account state",
+    "journeyOverviewEyebrow": "Your journey",
+    "unitEyebrow": "Unit {{order}}",
+    "unitProgressSummary": "{{completed}}/{{total}} lessons completed.",
+    "unitUnlockedSummary": "{{unlocked}}/{{total}} lessons available now",
+    "unitLockedSummary": "{{locked}} lessons unlock in sequence",
+    "nextLessonLabel": "Next step",
+    "openNextStepSummary": "The closest lesson to continue now.",
+    "lockedNextStepSummary": "Complete the previous lesson to unlock this step.",
+    "continueUnitCta": "Continue this unit",
+    "showUnitDetailCta": "Show lessons and pack",
+    "hideUnitDetailCta": "Hide unit details",
+    "placementEntryBadge": "Recommended start",
+    "placementUnlockedBadge": "Unlocked by placement",
+    "currentStageBadge": "Current stage",
+    "completedStageBadge": "Completed stage",
+    "milestoneBadge": "Conversation milestone",
+    "milestoneReactionBadge": "Milestone",
+    "milestoneReachedReactionTitle": "You reached {{stage}}",
+    "milestoneReachedReactionBody": "This stage is now part of your real progress. The next nodes unlock with clearer purpose from here.",
+    "milestoneUpcomingReactionTitle": "{{stage}} is coming up",
+    "milestoneUpcomingReactionBody": "Keep going through your current node to reach the next major step in the path.",
+    "reactionDismissCta": "Got it",
+    "continueJourneyCta": "Continue this stage",
+    "currentStageLabel": "Current stage:",
+    "nextMilestoneLabel": "Next big step:",
+    "futureJourneyTitle": "Next stages",
+    "lessonNodeLabel": "Lesson",
+    "reviewNodeLabel": "Review",
+    "checkpointNodeLabel": "Checkpoint",
+    "personalizedPracticeNodeLabel": "Personalized practice",
+    "currentNodeLabel": "Continue now",
+    "placementNodeLabel": "Recommended start",
+    "availableNodeLabel": "Available",
+    "completedNodeLabel": "Completed",
+    "lockedNodeLabel": "Locked",
+    "packSectionTitle": "Offline pack",
+    "lessonListTitle": "Unit lessons",
+    "lockedLabel": "Locked",
+    "unlockedLabel": "Unlocked",
+    "reviewBadge": "Review",
+    "checkpointBadge": "Checkpoint lesson",
+    "offlineStatusLabel": "Offline pack:",
+    "offlineStatusNotDownloaded": "Not downloaded",
+    "offlineStatusDownloading": "Downloading",
+    "offlineStatusDownloaded": "Downloaded",
+    "offlineStatusFailed": "Failed",
+    "offlineStatusRemoving": "Removing",
+    "offlinePackSize": "Size: {{sizeMb}} MB",
+    "downloadPackCta": "Download pack",
+    "removePackCta": "Remove pack"
+  },
+  "lessonObjective": {
+    "navTitle": "Lesson objective",
+    "preLessonLabel": "Before the lesson",
+    "passRule": "Answer at least {{accuracy}}% correctly to pass.",
+    "startCta": "Start lesson",
+    "resumeCta": "Resume",
+    "restartCta": "Start over",
+    "resumeNotice": "You paused this lesson. Continue from your last step or restart from the beginning.",
+    "startedNotice": "The interactive lesson session connects to the next plan.",
+    "missingLesson": "Selected lesson was not found."
+  },
+  "progressionStages": {
+    "orientation": {
+      "title": "Orientation and foundation",
+      "summary": "Start calmly with sounds, core words, and very basic phrases."
+    },
+    "survivalBasics": {
+      "title": "Survival basics",
+      "summary": "Build greetings, numbers, time, and basic needs for real situations."
+    },
+    "basicConversation": {
+      "title": "Basic conversation",
+      "summary": "Start and answer short conversations in familiar everyday contexts."
+    },
+    "functionalIndependence": {
+      "title": "Functional independence",
+      "summary": "Express plans, problems, requests, and explanations with more control."
+    },
+    "confidentInteraction": {
+      "title": "Confident interaction",
+      "summary": "Handle longer exchanges on familiar topics and daily situations."
+    },
+    "advancedFluency": {
+      "title": "Advanced fluency",
+      "summary": "Handle abstract topics, nuance, and longer discussions more flexibly."
+    }
+  },
+  "curriculum": {
+    "units": {
+      "basicsConnection": {
+        "title": "Starting daily connection"
+      },
+      "dailyMomentum": {
+        "title": "Daily momentum"
+      },
+      "foodTime": {
+        "title": "Food, numbers, and time"
+      },
+      "peopleTravel": {
+        "title": "People, places, and conversation"
+      },
+      "mnFirstPhrases": {
+        "title": "First Mongolian phrases"
+      },
+      "mnSurvivalTravel": {
+        "title": "Survival and travel Mongolian"
+      },
+      "mnFoodTime": {
+        "title": "Mongolian food, numbers, and time"
+      },
+      "mnPeoplePlaces": {
+        "title": "People and places in Mongolian"
+      },
+      "mnSoundsGreetings": {
+        "title": "Sounds and greetings"
+      },
+      "mnPolitenessIntros": {
+        "title": "Politeness and introductions"
+      },
+      "mnBasicQuestions": {
+        "title": "Basic Mongolian questions"
+      },
+      "mnNeedsHelp": {
+        "title": "Needs, help, and feelings"
+      },
+      "mnFoodMarketExpanded": {
+        "title": "Food, drinks, and markets"
+      },
+      "mnNumbersTimeExpanded": {
+        "title": "Numbers, time, and money"
+      },
+      "mnDirectionsDialogues": {
+        "title": "Directions and short dialogues"
+      }
+    },
+    "lessons": {
+      "greetingsHello": {
+        "title": "Greeting basics"
+      },
+      "greetingsQuestions": {
+        "title": "Ask short questions"
+      },
+      "greetingsReview": {
+        "title": "Greeting review"
+      },
+      "routineStart": {
+        "title": "Start daily routines"
+      },
+      "routineSupport": {
+        "title": "Ask for help"
+      },
+      "routineReview": {
+        "title": "Daily review"
+      },
+      "foodOrder": {
+        "title": "Order food and drinks"
+      },
+      "numbersTime": {
+        "title": "Numbers and time"
+      },
+      "foodTimeReview": {
+        "title": "Food and time checkpoint"
+      },
+      "familyPeople": {
+        "title": "Family and people"
+      },
+      "travelPlaces": {
+        "title": "Travel places"
+      },
+      "basicConversationCheckpoint": {
+        "title": "Basic conversation checkpoint"
+      },
+      "mnGreetingsHello": {
+        "title": "Say hello in Mongolian"
+      },
+      "mnPoliteBasics": {
+        "title": "Thanks and polite basics"
+      },
+      "mnGreetingsCheckpoint": {
+        "title": "Greetings checkpoint"
+      },
+      "mnHelpNeeds": {
+        "title": "Ask for help and basic needs"
+      },
+      "mnTravelBasics": {
+        "title": "Travel questions"
+      },
+      "mnSurvivalCheckpoint": {
+        "title": "Survival phrase checkpoint"
+      },
+      "mnFoodMarket": {
+        "title": "Food and market phrases"
+      },
+      "mnNumbersTime": {
+        "title": "Numbers and time in Mongolian"
+      },
+      "mnFoodTimeCheckpoint": {
+        "title": "Food and time checkpoint"
+      },
+      "mnFamilyPeople": {
+        "title": "Family and people in Mongolian"
+      },
+      "mnDirectionsPlaces": {
+        "title": "Directions and places"
+      },
+      "mnConversationCheckpoint": {
+        "title": "Conversation checkpoint"
+      },
+      "mnSoundsVowels": {
+        "title": "Mongolian sounds and vowels"
+      },
+      "mnIntroduceName": {
+        "title": "Say your name"
+      },
+      "mnIntroPolitenessReview": {
+        "title": "Introduction review"
+      },
+      "mnLanguageAbility": {
+        "title": "Talk about language ability"
+      },
+      "mnQuestionWords": {
+        "title": "Ask who, where, and when"
+      },
+      "mnQuestionCheckpoint": {
+        "title": "Question checkpoint"
+      },
+      "mnFeelingsHealth": {
+        "title": "Feelings and health"
+      },
+      "mnNeedsHelpReview": {
+        "title": "Needs and help review"
+      },
+      "mnDrinksFood": {
+        "title": "Drinks and simple food"
+      },
+      "mnFoodMarketCheckpoint": {
+        "title": "Market checkpoint"
+      },
+      "mnMoneyCounting": {
+        "title": "Money and counting"
+      },
+      "mnNumberTimeReview": {
+        "title": "Number and time review"
+      },
+      "mnPlacesAroundTown": {
+        "title": "Places around town"
+      },
+      "mnPeoplePlacesCheckpoint": {
+        "title": "People and places checkpoint"
+      },
+      "mnShortDialogues": {
+        "title": "Short dialogue repair phrases"
+      }
+    },
+    "objectives": {
+      "greetingsHello": "Learn simple greetings and short self-introductions.",
+      "greetingsQuestions": "Understand and use short questions about names, origin, and location.",
+      "greetingsReview": "Combine and reinforce greetings and introduction phrases.",
+      "routineStart": "Understand and say basic English phrases for starting the day.",
+      "routineSupport": "Use phrases for asking for help or directions.",
+      "routineReview": "Reinforce key everyday phrases in a checkpoint lesson.",
+      "foodOrder": "Order simple food or drinks and ask about prices.",
+      "numbersTime": "Use basic numbers and time phrases in daily situations.",
+      "foodTimeReview": "Review ordering, prices, numbers, and time together.",
+      "familyPeople": "Talk about family members and people around you.",
+      "travelPlaces": "Ask about places and understand simple directions.",
+      "basicConversationCheckpoint": "Combine greetings, needs, family, time, and travel questions in short conversations.",
+      "mnGreetingsHello": "Recognize and say basic Mongolian greetings in Cyrillic and romanized form.",
+      "mnPoliteBasics": "Use thank you, sorry, and simple polite phrases with script support.",
+      "mnGreetingsCheckpoint": "Review greetings, introductions, and goodbye phrases in Mongolian.",
+      "mnHelpNeeds": "Ask for help and express simple needs such as water or a doctor.",
+      "mnTravelBasics": "Ask basic travel questions such as where the bus or stop is.",
+      "mnSurvivalCheckpoint": "Review practical survival phrases across greetings, help, and travel.",
+      "mnFoodMarket": "Use Mongolian phrases for tea, food, and market prices.",
+      "mnNumbersTime": "Recognize basic Mongolian numbers and time questions.",
+      "mnFoodTimeCheckpoint": "Review food, price, number, and time phrases in Mongolian.",
+      "mnFamilyPeople": "Introduce family and friends using Cyrillic and romanized support.",
+      "mnDirectionsPlaces": "Ask for hotels, banks, and simple directions in Mongolian.",
+      "mnConversationCheckpoint": "Combine core Mongolian phrases into a short beginner conversation.",
+      "mnSoundsVowels": "Hear and recognize beginner Mongolian sounds through learner-friendly romanization.",
+      "mnIntroduceName": "Introduce yourself with short Mongolian name phrases.",
+      "mnIntroPolitenessReview": "Review polite phrases, names, greetings, and goodbyes.",
+      "mnLanguageAbility": "Ask and answer simple questions about speaking English or Mongolian.",
+      "mnQuestionWords": "Use essential Mongolian question words for where, when, and why.",
+      "mnQuestionCheckpoint": "Review question words and language-ability phrases together.",
+      "mnFeelingsHealth": "Say simple feelings and health needs such as tired, sick, hot, or cold.",
+      "mnNeedsHelpReview": "Review help, needs, feelings, and health phrases.",
+      "mnDrinksFood": "Ask for water, tea, coffee, and simple food in Mongolian.",
+      "mnFoodMarketCheckpoint": "Review ordering, prices, food, and drink phrases.",
+      "mnMoneyCounting": "Use simple money and counting phrases for prices.",
+      "mnNumberTimeReview": "Review numbers, time, and money phrases together.",
+      "mnPlacesAroundTown": "Recognize and ask for common town places.",
+      "mnPeoplePlacesCheckpoint": "Review family, friends, and town-place phrases.",
+      "mnShortDialogues": "Use short repair phrases such as asking someone to repeat or speak slowly."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+appId: com.anonymous.nomadlingo-mobile
+name: "Phase 16 lesson entry smoke"
+---
+- launchApp:
+    stopApp: false
+- assertVisible: "Үргэлжлүүлэх"
+- tapOn: "Үргэлжлүүлэх"
+- assertVisible: "Алгасах"
+- tapOn: "Алгасах"
+- assertVisible: "Суралцаж эхлэх"
+- tapOn: "Суралцаж эхлэх"
+- assertVisible: "Эхний хичээлээ эхлэх"
+- tapOn: "Эхний хичээлээ эхлэх"
+- assertVisible: "Хичээл эхлүүлэх"
+- tapOn: "Хичээл эхлүүлэх"
+- assertVisible:
+    id: "lesson-progress-track"
+- assertVisible:
+    id: "lesson-screen-shell"
+- assertVisible:
+    id: "exercise-multiple-choice"

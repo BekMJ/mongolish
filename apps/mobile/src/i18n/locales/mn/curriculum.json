@@ -1,0 +1,308 @@
+{
+  "home": {
+    "openPathCta": "Сургалтын зам нээх"
+  },
+  "coursePath": {
+    "navTitle": "Сургалтын зам",
+    "title": "Анхан шатны хөтөлбөр",
+    "subtitle": "Нэгж бүрийг дарааллаар нь нээж, зорилгоо харж хичээлээ эхлүүлээрэй.",
+    "syncStatusTitle": "Ахицын синк",
+    "syncStatusEyebrow": "Бүртгэлийн төлөв",
+    "journeyOverviewEyebrow": "Таны аялал",
+    "unitEyebrow": "Нэгж {{order}}",
+    "unitProgressSummary": "{{completed}}/{{total}} хичээлийг амжилттай дуусгасан байна.",
+    "unitUnlockedSummary": "{{unlocked}}/{{total}} хичээл одоо нээлттэй",
+    "unitLockedSummary": "{{locked}} хичээл дарааллаар нээгдэнэ",
+    "nextLessonLabel": "Дараагийн алхам",
+    "openNextStepSummary": "Одоо үргэлжлүүлэх хамгийн ойрын хичээл.",
+    "lockedNextStepSummary": "Өмнөх хичээлээ дуусгаад энэ алхам нээгдэнэ.",
+    "continueUnitCta": "Энэ нэгжийг үргэлжлүүлэх",
+    "showUnitDetailCta": "Нэгжийн хичээлүүд ба багцыг харах",
+    "hideUnitDetailCta": "Нэгжийн дэлгэрэнгүйг хураах",
+    "placementEntryBadge": "Танд санал болгосон эхлэл",
+    "placementUnlockedBadge": "Түвшинд тохируулан нээгдсэн",
+    "currentStageBadge": "Одоогийн шат",
+    "completedStageBadge": "Дууссан шат",
+    "milestoneBadge": "Ярианы чухал шат",
+    "milestoneReactionBadge": "Чухал шат",
+    "milestoneReachedReactionTitle": "{{stage}} шатанд хүрлээ",
+    "milestoneReachedReactionBody": "Энэ шат одоо таны бодит ахицын хэсэг боллоо. Эндээс дараагийн зангилаанууд илүү утгатай нээгдэнэ.",
+    "milestoneUpcomingReactionTitle": "{{stage}} шат ойртож байна",
+    "milestoneUpcomingReactionBody": "Одоогийн зангилаагаа үргэлжлүүлбэл замын дараагийн том үсрэлтийн шат руу шууд орно.",
+    "reactionDismissCta": "Ойлголоо",
+    "continueJourneyCta": "Энэ шатаа үргэлжлүүлэх",
+    "currentStageLabel": "Одоогийн шат:",
+    "nextMilestoneLabel": "Дараагийн том алхам:",
+    "futureJourneyTitle": "Дараагийн шатнууд",
+    "lessonNodeLabel": "Хичээл",
+    "reviewNodeLabel": "Давтлага",
+    "checkpointNodeLabel": "Шалгах",
+    "personalizedPracticeNodeLabel": "Танд тохирсон давтлага",
+    "currentNodeLabel": "Одоо үргэлжлүүлэх",
+    "placementNodeLabel": "Танд санал болгосон эхлэл",
+    "availableNodeLabel": "Нээлттэй",
+    "completedNodeLabel": "Дууссан",
+    "lockedNodeLabel": "Түгжээтэй",
+    "packSectionTitle": "Оффлайн багц",
+    "lessonListTitle": "Нэгжийн хичээлүүд",
+    "lockedLabel": "Түгжээтэй",
+    "unlockedLabel": "Нээлттэй",
+    "reviewBadge": "Давтлага",
+    "checkpointBadge": "Шалгах хичээл",
+    "offlineStatusLabel": "Оффлайн багц:",
+    "offlineStatusNotDownloaded": "Татаагүй",
+    "offlineStatusDownloading": "Татаж байна",
+    "offlineStatusDownloaded": "Татсан",
+    "offlineStatusFailed": "Алдаатай",
+    "offlineStatusRemoving": "Устгаж байна",
+    "offlinePackSize": "Хэмжээ: {{sizeMb}} MB",
+    "downloadPackCta": "Багц татах",
+    "removePackCta": "Багц устгах"
+  },
+  "lessonObjective": {
+    "navTitle": "Хичээлийн зорилго",
+    "preLessonLabel": "Хичээл эхлэхийн өмнө",
+    "passRule": "Амжилттай тооцогдохын тулд дор хаяж {{accuracy}}% зөв хариулна.",
+    "startCta": "Хичээл эхлүүлэх",
+    "resumeCta": "Өмнөхөөс үргэлжлүүлэх",
+    "restartCta": "Эхнээс нь дахин эхлэх",
+    "resumeNotice": "Та энэ хичээлийг түр зогсоосон байна. Өмнөх алхмаасаа үргэлжлүүлэх эсвэл дахин эхлүүлэх боломжтой.",
+    "startedNotice": "Хичээлийн интерактив сесс дараагийн төлөвлөгөөнд холбогдоно.",
+    "missingLesson": "Сонгосон хичээл олдсонгүй."
+  },
+  "progressionStages": {
+    "orientation": {
+      "title": "Эхлэл ба суурь танилцах",
+      "summary": "Авиазүй, үндсэн үгс, маш анхан шатны хэллэгээс тайван эхэлнэ."
+    },
+    "survivalBasics": {
+      "title": "Амьдралд хэрэгтэй анхан шат",
+      "summary": "Мэндчилгээ, тоо, цаг, хэрэгцээгээ хэлэх зэрэг суурь харилцааг бэхжүүлнэ."
+    },
+    "basicConversation": {
+      "title": "Энгийн ярианы шат",
+      "summary": "Өдөр тутмын энгийн нөхцөлд богино яриа эхлүүлж, хариулж сурна."
+    },
+    "functionalIndependence": {
+      "title": "Бие даан хэрэглэж эхлэх шат",
+      "summary": "Төлөвлөгөө, асуудал, хүсэлт, тайлбараа илүү бие даан илэрхийлж эхэлнэ."
+    },
+    "confidentInteraction": {
+      "title": "Итгэлтэй харилцах шат",
+      "summary": "Танил сэдэв, өдөр тутмын нөхцөлд илүү чөлөөтэй, урт яриа өрнүүлж чадна."
+    },
+    "advancedFluency": {
+      "title": "Ахисан чөлөөтэй хэрэглээ",
+      "summary": "Хийсвэр сэдэв, нарийн ялгаа, урт хэлэлцүүлгийг илүү уян хатан авч явна."
+    }
+  },
+  "curriculum": {
+    "units": {
+      "basicsConnection": {
+        "title": "Өдөр тутмын холбоо эхлүүлэх"
+      },
+      "dailyMomentum": {
+        "title": "Өдөр тутмын ахиц"
+      },
+      "foodTime": {
+        "title": "Хоол, тоо, цаг"
+      },
+      "peopleTravel": {
+        "title": "Хүмүүс, газар, яриа"
+      },
+      "mnFirstPhrases": {
+        "title": "Монгол хэлний эхний хэллэгүүд"
+      },
+      "mnSurvivalTravel": {
+        "title": "Аялал ба амьдралд хэрэгтэй монгол хэл"
+      },
+      "mnFoodTime": {
+        "title": "Монгол хоол, тоо, цаг"
+      },
+      "mnPeoplePlaces": {
+        "title": "Монгол хэлээр хүмүүс ба газар"
+      },
+      "mnSoundsGreetings": {
+        "title": "Авиа ба мэндчилгээ"
+      },
+      "mnPolitenessIntros": {
+        "title": "Эелдэг хэллэг ба танилцуулга"
+      },
+      "mnBasicQuestions": {
+        "title": "Монгол хэлний үндсэн асуултууд"
+      },
+      "mnNeedsHelp": {
+        "title": "Хэрэгцээ, тусламж, мэдрэмж"
+      },
+      "mnFoodMarketExpanded": {
+        "title": "Хоол, ундаа, зах"
+      },
+      "mnNumbersTimeExpanded": {
+        "title": "Тоо, цаг, мөнгө"
+      },
+      "mnDirectionsDialogues": {
+        "title": "Чиглэл ба богино яриа"
+      }
+    },
+    "lessons": {
+      "greetingsHello": {
+        "title": "Мэндчилгээний эхлэл"
+      },
+      "greetingsQuestions": {
+        "title": "Товч асуулт асуух"
+      },
+      "greetingsReview": {
+        "title": "Мэндчилгээний давтлага"
+      },
+      "routineStart": {
+        "title": "Өдөр тутмын үйлдлийг эхлүүлэх"
+      },
+      "routineSupport": {
+        "title": "Тусламж хүсэх өгүүлбэр"
+      },
+      "routineReview": {
+        "title": "Өдөр тутмын давтлага"
+      },
+      "foodOrder": {
+        "title": "Хоол, ундаа захиалах"
+      },
+      "numbersTime": {
+        "title": "Тоо ба цаг"
+      },
+      "foodTimeReview": {
+        "title": "Хоол ба цагийн шалгалт"
+      },
+      "familyPeople": {
+        "title": "Гэр бүл ба хүмүүс"
+      },
+      "travelPlaces": {
+        "title": "Аяллын газрууд"
+      },
+      "basicConversationCheckpoint": {
+        "title": "Энгийн ярианы шалгалт"
+      },
+      "mnGreetingsHello": {
+        "title": "Монгол хэлээр мэндлэх"
+      },
+      "mnPoliteBasics": {
+        "title": "Талархал ба эелдэг хэллэг"
+      },
+      "mnGreetingsCheckpoint": {
+        "title": "Мэндчилгээний шалгалт"
+      },
+      "mnHelpNeeds": {
+        "title": "Тусламж ба хэрэгцээгээ хэлэх"
+      },
+      "mnTravelBasics": {
+        "title": "Аяллын асуултууд"
+      },
+      "mnSurvivalCheckpoint": {
+        "title": "Хэрэгтэй хэллэгийн шалгалт"
+      },
+      "mnFoodMarket": {
+        "title": "Хоол ба захын хэллэг"
+      },
+      "mnNumbersTime": {
+        "title": "Монгол тоо ба цаг"
+      },
+      "mnFoodTimeCheckpoint": {
+        "title": "Хоол ба цагийн шалгалт"
+      },
+      "mnFamilyPeople": {
+        "title": "Монгол хэлээр гэр бүл ба хүмүүс"
+      },
+      "mnDirectionsPlaces": {
+        "title": "Чиглэл ба газар"
+      },
+      "mnConversationCheckpoint": {
+        "title": "Ярианы шалгалт"
+      },
+      "mnSoundsVowels": {
+        "title": "Монгол авиа ба эгшиг"
+      },
+      "mnIntroduceName": {
+        "title": "Нэрээ хэлэх"
+      },
+      "mnIntroPolitenessReview": {
+        "title": "Танилцуулгын давтлага"
+      },
+      "mnLanguageAbility": {
+        "title": "Хэлний чадвараа хэлэх"
+      },
+      "mnQuestionWords": {
+        "title": "Хэн, хаана, хэзээ гэж асуух"
+      },
+      "mnQuestionCheckpoint": {
+        "title": "Асуултын шалгалт"
+      },
+      "mnFeelingsHealth": {
+        "title": "Мэдрэмж ба эрүүл мэнд"
+      },
+      "mnNeedsHelpReview": {
+        "title": "Хэрэгцээ ба тусламжийн давтлага"
+      },
+      "mnDrinksFood": {
+        "title": "Ундаа ба энгийн хоол"
+      },
+      "mnFoodMarketCheckpoint": {
+        "title": "Захын шалгалт"
+      },
+      "mnMoneyCounting": {
+        "title": "Мөнгө ба тоолох"
+      },
+      "mnNumberTimeReview": {
+        "title": "Тоо ба цагийн давтлага"
+      },
+      "mnPlacesAroundTown": {
+        "title": "Хотын газрууд"
+      },
+      "mnPeoplePlacesCheckpoint": {
+        "title": "Хүмүүс ба газрын шалгалт"
+      },
+      "mnShortDialogues": {
+        "title": "Богино ярианы засвар хэллэг"
+      }
+    },
+    "objectives": {
+      "greetingsHello": "Энгийн мэндчилгээ хэлж, өөрийгөө товч танилцуулж сурна.",
+      "greetingsQuestions": "Нэр, гарал, байршлыг асуух богино асуултыг ойлгож хэрэглэнэ.",
+      "greetingsReview": "Мэндчилгээ болон танилцах өгүүлбэрүүдийг нэгтгэн бататгана.",
+      "routineStart": "Өдрийн эхлэлтэй холбоотой үйлдлүүдийг англиар ойлгож хэлж сурна.",
+      "routineSupport": "Тусламж хүсэх, чиглэл лавлах үед хэрэгтэй өгүүлбэрийг хэрэглэнэ.",
+      "routineReview": "Өдөр тутмын ярианы гол өгүүлбэрүүдийг шалгах хичээлээр бататгана.",
+      "foodOrder": "Хоол, ундаа захиалж үнэ асуух энгийн өгүүлбэрийг сурна.",
+      "numbersTime": "Өдөр тутмын нөхцөлд тоо болон цагийн хэллэгийг хэрэглэнэ.",
+      "foodTimeReview": "Захиалга, үнэ, тоо, цагийн хэллэгийг хамтад нь давтана.",
+      "familyPeople": "Гэр бүл, найз нөхөд, эргэн тойрныхоо хүмүүсийн тухай ярина.",
+      "travelPlaces": "Газар асууж, энгийн чиглэл ойлгож сурна.",
+      "basicConversationCheckpoint": "Мэндчилгээ, хэрэгцээ, гэр бүл, цаг, аяллын асуултыг богино ярианд нэгтгэнэ.",
+      "mnGreetingsHello": "Кирилл болон латин галигтайгаар монгол мэндчилгээг таньж, хэлж сурна.",
+      "mnPoliteBasics": "Баярлалаа, уучлаарай зэрэг эелдэг хэллэгийг бичигтэй нь хэрэглэж сурна.",
+      "mnGreetingsCheckpoint": "Мэндчилгээ, танилцуулга, салах ёсны хэллэгийг монголоор давтана.",
+      "mnHelpNeeds": "Ус, эмч, тусламж гэх мэт энгийн хэрэгцээгээ монголоор хэлж сурна.",
+      "mnTravelBasics": "Автобус, буудал зэрэг аяллын богино асуултыг монголоор асууж сурна.",
+      "mnSurvivalCheckpoint": "Мэндчилгээ, тусламж, аяллын гол хэллэгүүдийг нэгтгэн шалгана.",
+      "mnFoodMarket": "Цай, хоол, захын үнэ асуух монгол хэллэгийг сурна.",
+      "mnNumbersTime": "Монгол тоо болон цаг асуух хэллэгийг таньж сурна.",
+      "mnFoodTimeCheckpoint": "Хоол, үнэ, тоо, цагийн монгол хэллэгийг давтана.",
+      "mnFamilyPeople": "Кирилл ба галигийн дэмжлэгтэйгээр гэр бүл, найзаа танилцуулна.",
+      "mnDirectionsPlaces": "Зочид буудал, банк, чиглэл асуух хэллэгийг монголоор хэрэглэнэ.",
+      "mnConversationCheckpoint": "Гол монгол хэллэгүүдийг анхан шатны богино ярианд нэгтгэнэ.",
+      "mnSoundsVowels": "Анхан шатанд хэрэгтэй монгол авиаг суралцагчид ойлгомжтой галигтайгаар танина.",
+      "mnIntroduceName": "Нэрээ хэлэх богино монгол хэллэгийг хэрэглэнэ.",
+      "mnIntroPolitenessReview": "Эелдэг хэллэг, нэр, мэндчилгээ, салах ёсыг давтана.",
+      "mnLanguageAbility": "Англи эсвэл монголоор ярьдаг эсэхийг энгийнээр асууж хариулна.",
+      "mnQuestionWords": "Хаана, хэзээ, яагаад зэрэг үндсэн асуултын үгийг хэрэглэнэ.",
+      "mnQuestionCheckpoint": "Асуултын үг болон хэлний чадварын хэллэгийг хамтад нь давтана.",
+      "mnFeelingsHealth": "Ядарсан, өвчтэй, халуун, хүйтэн зэрэг энгийн мэдрэмжээ хэлнэ.",
+      "mnNeedsHelpReview": "Тусламж, хэрэгцээ, мэдрэмж, эрүүл мэндийн хэллэгийг давтана.",
+      "mnDrinksFood": "Ус, цай, кофе, энгийн хоол хүсэх хэллэгийг монголоор хэрэглэнэ.",
+      "mnFoodMarketCheckpoint": "Захиалга, үнэ, хоол, ундааны хэллэгийг давтана.",
+      "mnMoneyCounting": "Үнийн үед хэрэгтэй мөнгө болон тоолох хэллэгийг хэрэглэнэ.",
+      "mnNumberTimeReview": "Тоо, цаг, мөнгөний хэллэгийг хамтад нь давтана.",
+      "mnPlacesAroundTown": "Хотын нийтлэг газрыг таньж, асууж сурна.",
+      "mnPeoplePlacesCheckpoint": "Гэр бүл, найз, хотын газрын хэллэгийг давтана.",
+      "mnShortDialogues": "Дахин хэлэх, удаан хэлэх зэрэг богино ярианы засвар хэллэгийг хэрэглэнэ."
+    }
+  }
+}

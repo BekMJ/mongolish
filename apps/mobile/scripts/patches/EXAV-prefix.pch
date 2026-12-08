@@ -1,0 +1,29 @@
+#ifdef __OBJC__
+#import <UIKit/UIKit.h>
+
+static inline NSError *EXErrorWithMessage(NSString *message)
+{
+  return [NSError errorWithDomain:@"EXAVErrorDomain"
+                             code:-1
+                         userInfo:@{NSLocalizedDescriptionKey: message ?: @"Unknown EXAV error"}];
+}
+
+#define EXFatal(error) do { \
+  NSError *exav_error__ = (error); \
+  @throw [NSException exceptionWithName:@"EXAVFatalError" \
+                                 reason:exav_error__.localizedDescription \
+                               userInfo:nil]; \
+} while (0)
+
+#define EXLogInfo(format, ...) NSLog((@"[EXAV][info] " format), ##__VA_ARGS__)
+#define EXLogWarn(format, ...) NSLog((@"[EXAV][warn] " format), ##__VA_ARGS__)
+#define EXLogError(format, ...) NSLog((@"[EXAV][error] " format), ##__VA_ARGS__)
+#else
+#ifndef FOUNDATION_EXPORT
+#if defined(__cplusplus)
+#define FOUNDATION_EXPORT extern "C"
+#else
+#define FOUNDATION_EXPORT extern
+#endif
+#endif
+#endif

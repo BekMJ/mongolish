@@ -1,0 +1,220 @@
+appId: com.anonymous.nomadlingo-mobile
+name: "Phase 16 lesson full journey"
+---
+- launchApp:
+    stopApp: false
+- assertVisible:
+    id: "lesson-progress-track"
+- assertVisible:
+    id: "exercise-multiple-choice"
+
+- tapOn:
+    id: "exercise-choice-choice-hello"
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "exercise-tap-order"
+    direction: UP
+- assertVisible:
+    id: "exercise-tap-order"
+
+- tapOn:
+    id: "exercise-token-token-hello"
+- tapOn:
+    id: "exercise-token-token-how"
+- tapOn:
+    id: "exercise-token-token-are-you"
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "exercise-short-text"
+    direction: UP
+- assertVisible:
+    id: "exercise-short-text"
+
+- tapOn:
+    id: "exercise-short-text-input"
+- inputText: "hello"
+- hideKeyboard
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "exercise-multiple-choice"
+    direction: UP
+- assertVisible:
+    id: "exercise-multiple-choice"
+
+- tapOn:
+    id: "exercise-choice-choice-morning"
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "exercise-listen-select"
+    direction: UP
+- assertVisible:
+    id: "exercise-listen-select"
+
+- tapOn:
+    id: "exercise-choice-choice-see-you"
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- assertVisible:
+    id: "lesson-feedback-retry"
+- assertVisible:
+    id: "exercise-listen-transcript"
+- tapOn:
+    id: "lesson-feedback-retry"
+- scrollUntilVisible:
+    element:
+      id: "exercise-listen-select"
+    direction: UP
+- assertVisible:
+    id: "exercise-listen-select"
+- tapOn:
+    id: "exercise-choice-choice-hello-there"
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "exercise-speak-repeat"
+    direction: UP
+- assertVisible:
+    id: "exercise-speak-repeat"
+
+- tapOn:
+    id: "exercise-speak-continue-without-mic"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- assertVisible:
+    id: "lesson-feedback-retry"
+- assertVisible:
+    id: "lesson-session-speaking-fallback-notice"
+- tapOn:
+    id: "lesson-feedback-retry"
+- scrollUntilVisible:
+    element:
+      id: "exercise-speak-repeat"
+    direction: UP
+- assertVisible:
+    id: "exercise-speak-repeat"
+- tapOn:
+    id: "exercise-speak-continue-without-mic"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "exercise-tap-order"
+    direction: UP
+- assertVisible:
+    id: "exercise-tap-order"
+
+- tapOn:
+    id: "exercise-token-token-can"
+- tapOn:
+    id: "exercise-token-token-you"
+- tapOn:
+    id: "exercise-token-token-help-me"
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "exercise-listen-select"
+    direction: UP
+- assertVisible:
+    id: "exercise-listen-select"
+
+- tapOn:
+    id: "exercise-choice-choice-help-me-please"
+- tapOn:
+    id: "exercise-submit"
+- scrollUntilVisible:
+    element:
+      id: "lesson-feedback-card"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-feedback-card"
+- tapOn:
+    id: "lesson-feedback-continue"
+- scrollUntilVisible:
+    element:
+      id: "lesson-session-complete"
+    direction: DOWN
+- assertVisible:
+    id: "lesson-session-complete"
+- assertVisible:
+    id: "lesson-session-complete-badge"
+- assertVisible:
+    id: "lesson-session-complete-progress-track"
+- assertVisible:
+    id: "lesson-session-finish"
+- tapOn:
+    id: "lesson-session-finish"
+- assertVisible: "Анхан шатны хөтөлбөр"
